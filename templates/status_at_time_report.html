@@ -49,8 +49,8 @@
                     <table class="table table-striped">
                         <thead>
                             <tr>
-                                <th>شماره پمپ</th>
-                                <th>نام</th>
+                                <th>چاه</th>
+                                <th>موقعیت</th>
                                 <th>وضعیت</th>
                                 <th>تاریخ تغییر</th>
                                 <th>علت</th>
@@ -61,7 +61,7 @@
                             {% for item in results %}
                             <tr>
                                 <td>{{ item.pump_number }}</td>
-                                <td>{{ item.name }}</td>
+                                <td>{{ item.location }}</td>
                                 <td>
                                     <span class="badge {% if item.status == 'ON' %}bg-success{% else %}bg-danger{% endif %}">
                                         {{ 'روشن' if item.status == 'ON' else 'خاموش' }}

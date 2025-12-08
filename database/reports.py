@@ -111,7 +111,7 @@ def get_status_at_time_report(date_jalali, time, display_type):
 
     for pump_id in range(1, 59):
         last_event = conn.execute('''
-            SELECT ph.action, ph.event_time, ph.reason, ph.notes, p.pump_number, p.name
+            SELECT ph.action, ph.event_time, ph.reason, ph.notes, p.pump_number, p.name, p.location
             FROM pump_history ph
             JOIN pumps p ON ph.pump_id = p.id
             WHERE ph.pump_id = ? AND ph.event_time <= ?
@@ -127,6 +127,7 @@ def get_status_at_time_report(date_jalali, time, display_type):
                 results.append({
                     'pump_number': last_event['pump_number'],
                     'name': last_event['name'],
+                    'location': last_event['location'],
                     'status': status,
                     'last_change': last_change_jalali,
                     'reason': last_event['reason'],

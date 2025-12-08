@@ -194,7 +194,7 @@
                         </span>
                     </div>
                     {% else %}
-                    <div class="alert alert-warning text-center py-2 mb-0">
+                    <div class="alert alert-warning text-center py-1 mb-0">
                         <small>
                             <i class="bi bi-info-circle"></i>
                             {% if pump.well_status == 'inactive' %}
@@ -338,7 +338,7 @@
         
         // تنظیم تاریخ و زمان پیشفرض
         const now = new Date();
-        document.getElementById('actionDateJalali').value = '1404/07/19'; // خالی بذار
+        document.getElementById('actionDateJalali').value = '1404/09/00'; // خالی بذار
         document.getElementById('actionTime').value = now.toTimeString().split(' ')[0].substring(0, 5);
         
         // متن خلاصه عمل
